@@ -1,5 +1,4 @@
 Welcome to the chatgpt-documentation wiki!
 __TOC__
 
-[[About]]
-(https://github.com/simpletechgithub/chatgpt-documentation/wiki/About)
+# [[About]]
