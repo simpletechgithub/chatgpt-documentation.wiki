@@ -1,4 +1,4 @@
 Welcome to the chatgpt-documentation wiki!
 __TOC__
 
-#__[[About]]__
+__About__
