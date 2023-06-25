@@ -1,5 +1,5 @@
 * Home
-  - About
+  - [About](https://github.com/simpletechgithub/chatgpt-documentation/wiki/About)
 
 ***
 * ChatGPT Docs
