@@ -1,4 +1,4 @@
-# Application Specification: Cassiopae
+# Cassiopae Project Plan
 
 1. Introduction:
 Cassiopae is an enterprise-level software application designed to support end-to-end management of complex financial products and portfolios. It provides comprehensive functionality for loan origination, servicing, lease management, asset finance, and treasury management. Cassiopae helps financial institutions optimize their operations, reduce risk, and improve customer experience.
