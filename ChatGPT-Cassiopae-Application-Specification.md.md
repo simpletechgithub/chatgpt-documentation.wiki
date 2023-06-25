@@ -1,4 +1,4 @@
-Application Specification: Cassiopae
+# Application Specification: Cassiopae
 
 1. Introduction:
 Cassiopae is an enterprise-level software application designed to support end-to-end management of complex financial products and portfolios. It provides comprehensive functionality for loan origination, servicing, lease management, asset finance, and treasury management. Cassiopae helps financial institutions optimize their operations, reduce risk, and improve customer experience.
@@ -98,3 +98,50 @@ Cassiopae is an enterprise-level software application designed to support end-to
    - The project timeline will be determined based on the specific scope and requirements of the Cassiopae implementation. It is recommended to follow an iterative or agile development approach, with regular milestones and checkpoints for development, testing, and deployment.
 
 Note: The above application specification provides a general outline and can be customized based on the specific requirements and constraints of your organization and the Cassiopae implementation. It is important to collaborate with the project stakeholders, system administrators, and development team to tailor the specification to your organization's unique needs and priorities.
+
+# Deployment
+To deploy Cassiopae on-premises, you can follow these general steps:
+
+1. System Requirements Assessment:
+   - Review the system requirements provided by Cassiopae and ensure that your on-premises infrastructure meets or exceeds those requirements.
+   - Check hardware specifications, operating system compatibility, database requirements, network requirements, and other prerequisites.
+
+2. Infrastructure Setup:
+   - Set up the required infrastructure components, including servers, storage, and networking equipment.
+   - Install and configure the operating system and required software dependencies, such as web servers, application servers, and database servers.
+
+3. Database Setup:
+   - Install and configure the database management system (DBMS) that Cassiopae supports (e.g., Microsoft SQL Server, Oracle Database).
+   - Configure the database instance and create the necessary database schemas.
+
+4. Application Installation:
+   - Obtain the installation files or media from Cassiopae.
+   - Follow the provided installation instructions to install the Cassiopae application on the designated server(s).
+   - Configure the application settings and connect it to the configured database.
+
+5. Configuration and Customization:
+   - Configure the application settings based on your specific requirements, including system parameters, user roles, security settings, and integration points.
+   - Customize the application as needed, such as adding custom fields, workflows, or reports, to align with your business processes.
+
+6. Data Migration:
+   - If you have existing data that needs to be migrated to Cassiopae, develop a data migration plan and perform the necessary data extraction, transformation, and loading processes.
+   - Verify the data integrity and accuracy after migration.
+
+7. Testing and Quality Assurance:
+   - Conduct thorough testing of the deployed Cassiopae system to ensure its stability, functionality, and performance.
+   - Perform functional testing, integration testing, and user acceptance testing.
+   - Address any identified issues or bugs and retest as necessary.
+
+8. Security and Access Control:
+   - Implement appropriate security measures to protect the Cassiopae system, including network security, firewalls, and access controls.
+   - Configure user authentication and authorization mechanisms to ensure that only authorized users can access the system and its data.
+
+9. User Training and Documentation:
+   - Provide comprehensive training sessions to system administrators, end-users, and support staff on how to use and manage the Cassiopae system.
+   - Prepare user documentation, system administration guides, and other relevant documentation to support ongoing operations.
+
+10. Go-Live and Post-Deployment Support:
+   - Plan and execute the go-live process, including transitioning users to the live system and monitoring its performance and stability.
+   - Establish post-deployment support processes to address user inquiries, perform system maintenance, and apply software updates or patches as needed.
+
+Note: The specific deployment steps may vary depending on your organization's infrastructure, requirements, and the version of Cassiopae being deployed. It is important to refer to the official Cassiopae documentation and consult with their support or implementation team for detailed guidance tailored to your specific deployment scenario.
