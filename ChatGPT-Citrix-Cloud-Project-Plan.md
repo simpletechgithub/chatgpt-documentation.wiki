@@ -1,10 +1,11 @@
-Project Title: Implementation of Citrix Cloud
+Project Title: Citrix Cloud Adoption
 
 1. Project Overview:
 The objective of this project is to implement Citrix Cloud, a cloud-based management platform, to enhance the delivery of virtual desktops and applications to end users. Citrix Cloud provides centralized management, monitoring, and deployment capabilities for Citrix Virtual Apps and Desktops, enabling organizations to streamline operations, improve scalability, and enhance user experience. This project will involve planning, configuration, testing, and deployment of Citrix Cloud in the existing infrastructure.
 
 2. Project Goals:
 - Implement Citrix Cloud to centralize management and control of virtual desktops and applications.
+- Reduce reliance on a complex skillset to manage in-house backend Citrix Infrastructure
 - Enhance scalability and flexibility in delivering virtualized resources to end users.
 - Streamline the deployment and provisioning of virtual apps and desktops.
 - Improve performance and user experience through optimization and monitoring capabilities.
